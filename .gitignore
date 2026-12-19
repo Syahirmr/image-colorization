@@ -1,0 +1,36 @@
+﻿# Python & Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Archive, Raw Data & Heavy Checkpoints
+_local_archive/
+data/
+checkpoints/
+outputs/
+reference/
+*.zip
+*.zip.part
+*.pth
+*.pt
+
+# Whitelist lightweight FP16 deployment weights (<50 MB each)
+!artifacts/julay_best.pt
+!artifacts/v1_best_fp16.pt
+!artifacts/v2_best_fp16.pt
+
+# Internal Planning & Personal Agent Docs
+AGENTS.md
+CONTEXT.md
+PLAN.md
+STATE.md
+PRD.md
+SKILL.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/

@@ -1,0 +1,11 @@
+﻿--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+opencv-python-headless>=4.8
+scikit-image>=0.21
+matplotlib>=3.7
+streamlit>=1.50
+pandas>=2.0
+pillow>=10.0
+jinja2>=3.1
